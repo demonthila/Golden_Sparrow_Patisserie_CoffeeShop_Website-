@@ -1,0 +1,10 @@
+# Netlify hosting for Golden Sparrow Patisserie (static site, no build step needed).
+# Only the public files are published; build.py, README and contact.php stay private.
+[build]
+  command = "mkdir -p _site && cp -r *.html assets _site/"
+  publish = "_site"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

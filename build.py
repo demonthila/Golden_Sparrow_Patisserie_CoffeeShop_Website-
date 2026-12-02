@@ -644,7 +644,8 @@ contact = head(f'Contact · {BIZ["name"]}, Sunbury',
 
 <section class="section" style="padding-top:0">
   <div class="wrap contact">
-    <form class="contact__form" action="contact.php" method="post" data-reveal novalidate>
+    <form class="contact__form" name="contact" action="/contact.html?sent=1" method="post" data-netlify="true" netlify-honeypot="website" data-reveal novalidate>
+      <input type="hidden" name="form-name" value="contact">
       <div class="form__msg" role="status" aria-live="polite" hidden></div>
       <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
       <div class="field-row">
