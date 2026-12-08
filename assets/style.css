@@ -608,3 +608,17 @@ body { background: var(--paper); }
 /* ---------- New Golden Sparrow badge logo ---------- */
 .footer__badge { display: block; width: 112px; height: auto; margin: 0 0 22px; }
 @media (max-width: 760px) { .footer__badge { width: 96px; } }
+
+/* ---------- Round badge logo in nav + loading screen ---------- */
+.nav__in { height: 112px; }
+.logo img { height: 96px; width: auto; }
+main { padding-top: 112px; }
+.intro__logo { width: min(340px, 66vw); }
+@media (max-width: 760px) {
+  .nav__in { height: 84px; }
+  .logo img { height: 70px; }
+  main { padding-top: 84px; }
+}
+@media (max-width: 760px) { .overlay { inset: 84px 0 0; } }
+.overlay .ig, .overlay .ig--nav { font-size: 18px; letter-spacing: 0; margin-top: 18px; }
+.overlay .ig .ig-icon { width: 20px; height: 20px; }

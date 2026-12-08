@@ -154,13 +154,14 @@ def head(title, desc, page, extra=""):
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32-v2.png">
 <link rel="apple-touch-icon" href="assets/img/favicon-v2.png">
 <meta property="og:image" content="{BIZ["url"]}/assets/img/og-image-v2.png">
+<link rel="preload" href="assets/img/logo-badge-v2.webp" as="image">
 <link rel="preload" href="assets/fonts/CabinetGrotesk-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{{var n=(performance.getEntriesByType('navigation')[0]||{{}}).type,r=document.referrer,i=n==='reload'||!r||new URL(r).origin!==location.origin;if(!i)document.documentElement.classList.add('intro-done')}}catch(e){{}}</script>
-<link rel="stylesheet" href="assets/style.css?v=19">
+<link rel="stylesheet" href="assets/style.css?v=21">
 {schema()}{extra}
 </head>
 <body>
-<div class="intro" aria-hidden="true"><img class="intro__logo" src="assets/img/logo-wordmark-v2.webp" alt=""></div>
+<div class="intro" aria-hidden="true"><img class="intro__logo" src="assets/img/logo-badge-v2.webp" alt=""></div>
 '''
 
 def nav(active):
@@ -173,7 +174,7 @@ def nav(active):
     return f'''<header class="nav">
   <div class="wrap nav__in">
     <nav class="nav__links" aria-label="Main">{desktop}</nav>
-    <a class="logo" href="index.html" aria-label="{BIZ["name"]} home"><img src="assets/img/logo-wordmark-v2.webp" alt="{BIZ["name"]}" width="190" height="34"></a>
+    <a class="logo" href="index.html" aria-label="{BIZ["name"]} home"><img src="assets/img/logo-badge-v2.webp" alt="{BIZ["name"]}" width="96" height="92"></a>
     <div class="nav__cta"><a class="btn" href="contact.html">Visit us</a></div>
     <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </div>
