@@ -52,7 +52,7 @@ IMG = {
     "churroscoffee": "assets/img/menu/churros.webp",  # real photo from Vani
     "fries": "photo-1630384060421-cb20d0e0649d",
     "softserve": "photo-1697125138277-962ef4126de4",
-    "sundae": "photo-1695886855588-47117bca2fe6",
+    "sundae": "assets/img/menu/sundae.webp",  # real photo from Vani
     "sandwich": "assets/img/menu/ham-cheese-toastie.webp",  # real photo from Vani
     "cakedisplay": "photo-1583338917451-face2751d8d5",
     "cake": "photo-1571115177098-24ec42ed204d",
@@ -66,6 +66,7 @@ IMG = {
     "pulledbeef": "assets/img/menu/pulled-beef-griller.webp",  # real photo from Vani
     "cheesecake": "assets/img/menu/raspberry-white-choc-cheesecake.webp",  # real photo from Vani
     "peartart": "assets/img/menu/lemon-lime-pear-tart.webp",  # real photo from Vani
+    "toastietomato": "assets/img/menu/ham-cheese-tomato-toastie.webp",  # real photo from Vani
     "espresso": "photo-1475296204602-08d15839e95f",
     "mango": "photo-1623065422902-30a2d299bbe4",
     "tropical": "photo-1778449270554-3e5b17cfebc6",
@@ -79,7 +80,7 @@ IMG = {
     "griller2": "photo-1621852004158-f3bc188ace2d",
     "hccroissant": "assets/img/menu/ham-cheese-croissant.webp",  # real photo from Vani
     "bananabread": "assets/img/menu/banana-bread.webp",  # real photo from Vani
-    "scones": "photo-1589114471223-dec0d8d572c6",
+    "scones": "assets/img/menu/scones-jam-cream.webp",  # real photo from Vani
     "pies": "assets/img/menu/beef-pie.webp",  # real photo from Vani
     "almondcroissant": "photo-1759303380903-11154bc5d5bf",
     "raisintoast": "photo-1782846105211-5543693408ce",
@@ -429,7 +430,7 @@ menu_cats = [
     ], [("Add malt", "Available"), ("Extra flavour", "Available"), ("Make it a thick shake", "Available")]),
     ("toasties", "Toasties &amp; bakery", "Freshly made, every day. Toasties available on white or wholemeal bread.", [
         ("sandwich", "Ham &amp; Cheese Toastie", "Ham and melted cheese, toasted golden.", ["Toasted"]),
-        ("griller2", "Ham, Cheese &amp; Tomato Toastie", "Ham, cheese and tomato, toasted golden.", ["Toasted"]),
+        ("toastietomato", "Ham, Cheese &amp; Tomato Toastie", "Ham, cheese and tomato, toasted golden.", ["Toasted"]),
         ("sandwich", "Cheese Toastie", "Simple, melty and golden.", ["Toasted"]),
         ("hccroissant", "Ham &amp; Cheese Croissant", "A buttery croissant filled with ham and cheese.", ["Bakery"]),
     ]),
@@ -455,7 +456,7 @@ menu_cats = [
         ("cheesecake", "Raspberry White Chocolate Cheesecake", "A creamy white chocolate cheesecake slice with raspberry.", ["Sweet", "Cake slice"]),
         ("peartart", "Lemon, Lime &amp; Pear Tart", "A zesty citrus and pear tart, served by the slice.", ["Sweet", "Cake slice"]),
         ("raisintoast", "Raisin Toast", "A café favourite.", ["Sweet"]),
-        ("scones", "Scones", "Freshly baked scones.", ["Sweet"]),
+        ("scones", "Scones", "Freshly baked scones with jam and cream.", ["Sweet"]),
         ("almondcroissant", "Almond Croissant", "Flaky and filled with almond cream.", ["Sweet", "Contains nuts"]),
     ]),
 ]
