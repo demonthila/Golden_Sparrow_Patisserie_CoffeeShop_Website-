@@ -280,8 +280,8 @@ home = head(f'{BIZ["name"]} · Café & patisserie in East Village, Sunbury',
     <h1 class="sr-only" id="hero-title">{BIZ["name"]}, café and patisserie in Sunbury</h1>
     <div class="hero__grid">
       <p class="display hero__left from-left" aria-hidden="true"><span class="line"><span>A little</span></span><span class="line"><span>sweetness</span></span></p>
-      <div class="hero__img"><div class="ph"><video class="hero__video" autoplay muted loop playsinline preload="auto" poster="{src("hero", 900)}" data-loop-start="0.3" data-loop-end="7.0" aria-label="Espresso pouring from the coffee machine at Golden Sparrow Patisserie">
-          <source src="https://videos.pexels.com/video-files/30284611/12981829_720_1680_24fps.mp4" type="video/mp4"></video></div></div>
+      <div class="hero__img"><div class="ph"><video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-latte-poster.webp" aria-label="Close-up of latte art in a cup at Golden Sparrow Patisserie">
+          <source src="assets/video/hero-latte.mp4" type="video/mp4"></video></div></div>
       <p class="display hero__right from-right" aria-hidden="true"><span class="line"><span>for every</span></span><span class="line"><span class="gold">occasion</span></span></p>
     </div>
     <div class="hero__bottom">
