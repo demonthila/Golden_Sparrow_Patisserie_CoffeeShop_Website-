@@ -151,16 +151,16 @@ def head(title, desc, page, extra=""):
 <meta property="og:url" content="{BIZ["url"]}/{page}">
 <meta property="og:locale" content="en_AU">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
-<link rel="apple-touch-icon" href="assets/img/favicon.png">
-<meta property="og:image" content="{BIZ["url"]}/assets/img/logo-full.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32-v2.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-v2.png">
+<meta property="og:image" content="{BIZ["url"]}/assets/img/og-image-v2.png">
 <link rel="preload" href="assets/fonts/CabinetGrotesk-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{{var n=(performance.getEntriesByType('navigation')[0]||{{}}).type,r=document.referrer,i=n==='reload'||!r||new URL(r).origin!==location.origin;if(!i)document.documentElement.classList.add('intro-done')}}catch(e){{}}</script>
-<link rel="stylesheet" href="assets/style.css?v=18">
+<link rel="stylesheet" href="assets/style.css?v=19">
 {schema()}{extra}
 </head>
 <body>
-<div class="intro" aria-hidden="true"><img class="intro__logo" src="assets/img/logo-wordmark.webp" alt=""></div>
+<div class="intro" aria-hidden="true"><img class="intro__logo" src="assets/img/logo-wordmark-v2.webp" alt=""></div>
 '''
 
 def nav(active):
@@ -173,7 +173,7 @@ def nav(active):
     return f'''<header class="nav">
   <div class="wrap nav__in">
     <nav class="nav__links" aria-label="Main">{desktop}</nav>
-    <a class="logo" href="index.html" aria-label="{BIZ["name"]} home"><img src="assets/img/logo-wordmark.webp" alt="{BIZ["name"]}" width="190" height="33"></a>
+    <a class="logo" href="index.html" aria-label="{BIZ["name"]} home"><img src="assets/img/logo-wordmark-v2.webp" alt="{BIZ["name"]}" width="190" height="34"></a>
     <div class="nav__cta"><a class="btn" href="contact.html">Visit us</a></div>
     <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </div>
@@ -185,6 +185,7 @@ def footer():
     return f'''<footer class="footer">
   <div class="wrap footer__top">
     <div class="footer__intro" data-reveal>
+      <img class="footer__badge" src="assets/img/logo-badge-light-v2.webp" alt="Golden Sparrow Patisserie logo" width="120" height="115" loading="lazy">
       <p class="footer__tag">A little café and patisserie at East Village in Sunbury.</p>
       <p class="status" data-open><span class="dot"></span>Open today</p>
       {ig_link()}
@@ -240,7 +241,7 @@ def item(name, note, tags=()):
 
 def visit_section():
     return f'''<section class="section visit-sec" id="visit" aria-labelledby="visit-title">
-  <img class="visit__mark" src="assets/img/logo-bird.webp" alt="" aria-hidden="true">
+  <img class="visit__mark" src="assets/img/logo-bird-v2.webp" alt="" aria-hidden="true">
   <div class="wrap visit3">
     <div class="visit3__info">
       <h2 class="h2" id="visit-title" data-reveal>Find us at East Village</h2>
@@ -259,7 +260,7 @@ def visit_section():
   </div>
 </section>'''
 
-MARQ = "".join(f'<span>{t}</span><img src="assets/img/logo-bird.webp" alt="">' for t in ['Freshly brewed coffee', 'Golden churros', 'Raffaello hot chocolate', 'Smoothies', 'Frappes', 'Milkshakes', 'Grillers', 'Sparrow fries', 'Soft serve sundaes', 'Bakery favourites'])
+MARQ = "".join(f'<span>{t}</span><img src="assets/img/logo-bird-light-v2.webp" alt="">' for t in ['Freshly brewed coffee', 'Golden churros', 'Raffaello hot chocolate', 'Smoothies', 'Frappes', 'Milkshakes', 'Grillers', 'Sparrow fries', 'Soft serve sundaes', 'Bakery favourites'])
 
 def gallery():
     items = [("latteart", "Latte art, poured by hand"), ("espresso", "Espresso, pulled fresh"), ("croissantcoffee", "Coffee &amp; something sweet"), ("beans", "Locally roasted beans"), ("macarons", "Little treats from the cabinet")]
@@ -296,7 +297,7 @@ home = head(f'{BIZ["name"]} · Café & patisserie in East Village, Sunbury',
 <div class="marquee" aria-hidden="true"><div class="marquee__track">{MARQ}{MARQ}</div></div>
 
 <section class="section" style="overflow:hidden" aria-labelledby="intro-title">
-  <img class="watermark" src="assets/img/logo-bird.webp" alt="" aria-hidden="true">
+  <img class="watermark" src="assets/img/logo-bird-v2.webp" alt="" aria-hidden="true">
   <div class="wrap split">
     <h2 class="h2" id="intro-title" data-reveal>It's the little things that make life beautiful.</h2>
     <div class="stack" data-stagger=".1">

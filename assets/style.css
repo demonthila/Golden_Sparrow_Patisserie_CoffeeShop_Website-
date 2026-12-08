@@ -604,3 +604,7 @@ body { background: var(--paper); }
 .ig--link .ig-icon { width: 18px; height: 18px; }
 .ig--nav { margin-top: 20px; font-size: 18px; }
 .contact__info .ig { font-size: inherit; }
+
+/* ---------- New Golden Sparrow badge logo ---------- */
+.footer__badge { display: block; width: 112px; height: auto; margin: 0 0 22px; }
+@media (max-width: 760px) { .footer__badge { width: 96px; } }
