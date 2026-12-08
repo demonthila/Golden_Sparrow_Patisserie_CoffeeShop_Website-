@@ -255,7 +255,7 @@ def visit_section():
       <p class="visit3__label">Opening hours</p>
       <table class="hours hours--lg"><tbody>{hours_rows()}</tbody></table>
     </div>
-    <div class="visit3__img" data-reveal="img">{photo("cakedisplay", "Cakes and sweets in the display cabinet at Golden Sparrow", 900, cls="par")}</div>
+    <div class="visit3__img" data-reveal="img">{photo("sundae", "Biscoff, Oreo and strawberry sundaes at Golden Sparrow Patisserie", 900, cls="par")}</div>
   </div>
 </section>'''
 
@@ -345,10 +345,6 @@ home = head(f'{BIZ["name"]} · Café & patisserie in East Village, Sunbury',
         <p class="body">Warm oak, soft light and a counter full of cakes and sweets. We've watched local families grow, and we know many of our regulars by name.</p>
         <div class="facts"><span>Dine in or takeaway</span><span>26 seats</span><span>Free parking</span><span>Dogs welcome outside</span></div>
       </div>
-    </div>
-    <div class="room">
-      <div data-reveal="img">{photo("interior", "Warm café interior with wooden tables", 1600, cls="par")}</div>
-      <div data-reveal="img" style="--d:.12s">{photo("cakedisplay", "Cakes and tarts in the display cabinet", 900, cls="par")}</div>
     </div>
   </div>
 </section>
