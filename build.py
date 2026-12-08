@@ -157,7 +157,7 @@ def head(title, desc, page, extra=""):
 <link rel="preload" href="assets/img/logo-badge-v2.webp" as="image">
 <link rel="preload" href="assets/fonts/CabinetGrotesk-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{{var n=(performance.getEntriesByType('navigation')[0]||{{}}).type,r=document.referrer,i=n==='reload'||!r||new URL(r).origin!==location.origin;if(!i)document.documentElement.classList.add('intro-done')}}catch(e){{}}</script>
-<link rel="stylesheet" href="assets/style.css?v=21">
+<link rel="stylesheet" href="assets/style.css?v=22">
 {schema()}{extra}
 </head>
 <body>
@@ -360,10 +360,9 @@ home = head(f'{BIZ["name"]} · Café & patisserie in East Village, Sunbury',
       </div>
       <a class="link" href="about.html" data-reveal>Read our story</a>
     </div>
-    <div class="cards cards--3" data-stagger=".1">
+    <div class="cards cards--3 cards--two" data-stagger=".1">
       {card("churroscoffee", "Golden churros", "Crisp, golden and dusted with sugar. Our sweet signature, best with a coffee.")}
       {card("cheesecake", "Cakes for every occasion", "Birthdays, celebrations or just because. Ask us about special occasion cakes.")}
-      {card("pastries", "Catering &amp; platters", "Customised platters for groups, events and the office.")}
     </div>
   </div>
 </section>
@@ -552,7 +551,7 @@ about = head(f'Our story · {BIZ["name"]}',
   <div class="wrap split" style="align-items:start">
     <div class="about-imgs">
       <div data-reveal="img">{photo("barista", "Barista pouring latte art", 900, cls="par")}</div>
-      <div data-reveal="img" style="--d:.12s">{photo("pastries", "Pastries in the display case", 900, cls="par")}</div>
+      <div data-reveal="img" style="--d:.12s">{photo("peartart", "Lemon, lime and pear tart slice at Golden Sparrow Patisserie", 900, cls="par")}</div>
     </div>
     <div class="stack" data-stagger=".1">
       <hr class="rule" data-reveal>
